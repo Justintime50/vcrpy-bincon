@@ -13,7 +13,7 @@ from vcrpy_bincon._version import __version__
 def convert_binary(cassette_dir: str) -> None:
     """Converts compressed, binary VCR responses into human-readable strings."""
     for filename in os.listdir(cassette_dir):
-        if filename.endswith(".yaml") or filename.endswith(".yml"):
+        if filename.endswith((".yaml", ".yml")):
             yaml = YAML()
             filepath = os.path.join(cassette_dir, filename)
 
