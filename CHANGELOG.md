@@ -1,6 +1,6 @@
 # CHANGELOG
 
-## v1.0.0 (2026-12-28)
+## v0.4.0 (2026-12-28)
 
 - BREAKING: Drops support for Python 3.10
 - Fixes rewriting cassettes that contain a binary request body or other `!!binary |` text when no response is converted
