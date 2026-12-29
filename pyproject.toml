@@ -7,7 +7,7 @@ name = "vcrpy-bincon"
 description = "Convert binary Python VCR cassette responses to human-readable strings."
 dynamic = ["version"]
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 license = "MIT"
 authors = [{ name = "Justintime50" }]
 urls = { Homepage = "http://github.com/Justintime50/vcrpy-bincon" }
