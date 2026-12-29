@@ -1,5 +1,13 @@
 # CHANGELOG
 
+## v0.3.1 (2026-12-28)
+
+- Fixes rewriting cassettes that contain a binary request body or other `!!binary |` text when no response is converted
+- Fixes crashes on null response bodies, null interactions, and binary responses that are not gzip-compressed JSON
+- Excludes tests from built wheels
+- Migrates license metadata to an SPDX expression
+- Updates mypy and the Codecov GitHub Action
+
 ## v0.3.0 (2025-11-18)
 
 - Drops support for Python 3.8 and 3.9
